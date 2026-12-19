@@ -1,6 +1,7 @@
 **[Home](Home)**
 
 *Start here*
+- [Installing](Installing)
 - [Getting Started](Getting-Started)
 - [How It Works](How-It-Works)
 
