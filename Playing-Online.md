@@ -19,7 +19,7 @@ That's the whole setup. Traffic is encrypted end-to-end for free.
 [Cloudflare Tunnel](https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/) (`cloudflared`) makes a free public address like `chat.yourdomain.com` — or a random `*.trycloudflare.com` address for a quick temporary share — without touching your router.
 
 - **Quick try:** `cloudflared tunnel --url http://localhost:8100` on the host prints a temporary `https://…trycloudflare.com` link. Share it, friends are in. The link dies when you stop it.
-- **Permanent:** a named tunnel tied to a (free) Cloudflare account + your own domain gives a stable address that survives restarts.
+- **Permanent:** a named tunnel tied to a (free) Cloudflare account + your own domain (~£10 a year, same as the VPS option) gives a stable address that survives restarts.
 
 Bonus: you get **HTTPS** — traffic is encrypted to Cloudflare and inside the tunnel, for free.
 
