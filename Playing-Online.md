@@ -25,7 +25,14 @@ Bonus: you get **HTTPS** — traffic is encrypted to Cloudflare and inside the t
 
 ## Option 3 — A machine that's already on the internet
 
-Rent a small cloud VPS (a few quid a month), install BOLLOCKS on it exactly as the [Installing](Installing) page says, and it is on the internet by nature. Same warnings as any public instance below — put it behind HTTPS or a tunnel too if you can. Costs money but needs nothing at your house and runs 24/7.
+Rent a small cloud VPS (a few quid a month), install BOLLOCKS on it exactly as the [Installing](Installing) page says, and it is on the internet by nature. Costs money but needs nothing at your house and runs 24/7.
+
+Two extras it really needs:
+
+- **A domain name** — ~£10 a year from any registrar (Namecheap, Cloudflare, etc.). Point it at the VPS's IP and friends type `chat.yourname.co.uk` instead of a bare IP address.
+- **An SSL certificate** — highly recommended, and free from [Let's Encrypt](https://letsencrypt.org). The painless way is to put **Caddy** in front of BOLLOCKS: it fetches and renews the cert by itself, so `https://` just works. certbot + nginx does the same job with more faff.
+
+Without the cert, logins and chat travel as plain postcards — same warning as every public option below.
 
 ## Option 4 — Port forwarding: the old-school way *(last resort)*
 
