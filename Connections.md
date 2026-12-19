@@ -23,6 +23,8 @@ Two tabs: **Connection** (API profiles) and **Injection** (prompt-layout presets
 
 The profile flagged **active** is your default generation connection. A character card can pin a different profile — the snarky goblin on a cheap model, the narrator on a fancy one.
 
+> Worth doing before you paste a key: **set a spend limit on it at the provider.** Most services let you cap a key per month or hard-stop it at a balance (OpenRouter → *Keys*, OpenAI → *Limits*, etc.). BOLLOCKS can't enforce a budget itself — a lively room has no idea what it's spending, and the provider's cap is the one that actually stops the meter.
+
 > Beginner note: "OpenAI-compatible" just means the service speaks the standard `/v1/chat/completions` API — OpenRouter, OpenAI, LM Studio, llama.cpp, text-generation-webui, Ollama, vLLM, and most hosted providers all do.
 
 ## Injection profiles
