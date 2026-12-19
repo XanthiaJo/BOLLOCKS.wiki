@@ -1,6 +1,16 @@
 # Installing BOLLOCKS
 
 BOLLOCKS is a single Node.js server with **zero npm dependencies** and a built-in SQLite database (`node:sqlite`) — no build step, no external database, nothing to compile. Pick your OS below; each section goes easiest-first.
+## One host, many browsers
+
+Only **one** machine ever runs BOLLOCKS — it owns everything: the chat history, the characters, the memories, the AI connection. Every *player*, including the host, just uses a web browser. Nobody else installs anything.
+
+So the real question is not "what do I install on" but "which one machine keeps it running":
+
+- **Your own PC** — simplest. Double-click the exe when you want to play; your browser opens to `localhost:8100`. Friends on the same Wi-Fi can join via `http://<your-ip>:8100` while it is running. Close the console window and the world sleeps until next time — nothing is lost, it is just off.
+- **A machine that stays on** — an old laptop in a closet, a home server/NAS, a cloud VPS. Same program, just left running: the chat is up 24/7, people drop in whenever, and phones/tablets join from anywhere. This is all "server" means here — not special hardware, just a machine you do not switch off.
+
+Either way the experience is identical — even the host plays through a browser tab. And on phones/tablets there is no app to install at all: open the address, optionally *Add to Home Screen* for an app icon.
 
 ## Windows
 
