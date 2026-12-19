@@ -82,7 +82,7 @@ To get actual replies: sign in → **Connection** → add an OpenAI-compatible A
 
 ## Updating
 
-- **Standalone exe/binary** — download the new file, drop it beside your `data/` (in-app self-update is disabled by design — the app lives inside the binary).
+- **Standalone exe/binary** — updates itself: click **Pull & update** in the version-badge menu and it downloads the new binary, swaps itself out, and restarts. (A manual swap still works — drop the new file beside your `data/`.)
 - **Source install** — the version badge at the bottom of the sidebar checks for updates and can pull one into a running server, or `git pull` + restart.
 - **Docker bundle** — run the next release's installer; the volume carries your data.
 
