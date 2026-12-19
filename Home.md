@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.png" width="96" alt="BOLLOCKS logo"></p>
+
 # B.O.L.L.O.C.K.S.
 
 ![The chat page](shots/chat.png)
