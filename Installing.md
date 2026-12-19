@@ -1,27 +1,38 @@
 # Installing BOLLOCKS
 
-BOLLOCKS is a single Node.js server with **zero npm dependencies** and a built-in SQLite database (`node:sqlite`) — no build step, no external database, nothing to compile. You need **Node.js 24 or newer**, or Docker.
+BOLLOCKS is a single Node.js server with **zero npm dependencies** and a built-in SQLite database (`node:sqlite`) — no build step, no external database, nothing to compile. Pick your OS below; each section goes easiest-first.
 
-## Option 0 — the standalone exe (easiest)
+## Windows
 
-Starting with the release that ships it, each GitHub release carries **`bollocks-<ver>-windows-x64.exe`** — the *entire app plus the Node runtime in one file*. No install, no Docker, no prerequisites:
+**Easiest — the standalone exe.** Releases ship **`bollocks-<ver>-windows-x64.exe`**: the entire app *and* the Node runtime in one file. No install, no prerequisites.
 
 1. Download the exe, put it anywhere
 2. Double-click it — a console window opens saying it's running, and your browser opens to http://localhost:8100
 3. Keep the console window open while you use it
 
-Your data lives in a `data/` folder created next to the exe. To update, download the new exe and drop it beside the old `data/` — everything carries over. (In-app self-update is disabled in this build by design — the app files live inside the exe.)
+Your data lives in a `data/` folder created next to the exe. To update, drop the new exe beside the old `data/` — everything carries over.
 
-**Mac:** releases also ship `bollocks-<ver>-macos-arm64.zip` (Apple Silicon) and `-x64.zip` (Intel). Unzip, then the first launch needs a one-time bypass — right-click → **Open** → **Open Anyway**, or `xattr -d com.apple.quarantine bollocks` in Terminal. Full instructions are in the zip's READ-ME-FIRST.txt. A Terminal window opens and the browser goes to the app; data lands in `data/` beside it.
+**Alternatively** — install [Node.js 24+](https://nodejs.org) yourself, unzip the release's `-source.zip`, then in a terminal inside that folder: `npm install` then `npm start`. Or use the `-docker.zip` bundle with Docker Desktop.
 
-Anyone can build for another OS/arch locally: `node scripts/make-exe.mjs --node <downloaded-node-binary>`.
+## macOS
 
-## Option A — plain Node.js (no Docker)
+**Easiest — the portable binary.** Releases ship **`bollocks-<ver>-macos-arm64.zip`** (Apple Silicon — M1 and newer) and **`bollocks-<ver>-macos-x64.zip`** (Intel). Unzip it, then:
 
-The simplest install: four commands.
+- First launch needs a one-time bypass (macOS blocks unsigned downloads): **right-click `bollocks` → Open → Open Anyway**
+- Or in Terminal, inside the folder: `xattr -d com.apple.quarantine bollocks` then `./bollocks`
+
+A Terminal window opens and your browser goes to http://localhost:8100 — keep it open while you use the app. Data lands in `data/` beside the binary; updates = swap the binary. The zip's `READ-ME-FIRST.txt` repeats all of this.
+
+> Not sure which Mac you have? Apple menu → *About This Mac*: "Chip" = arm64, "Processor" = Intel x64.
+
+**Alternatively** — same as Linux below: Node 24+ from [nodejs.org](https://nodejs.org) or `brew install node`, then the source install. Docker Desktop also works with the `-docker.zip` bundle.
+
+## Linux
+
+**Easiest — plain Node.js**, which is the app's native habitat:
 
 ```bash
-# 1. Install Node 24+ (LTS) — https://nodejs.org or your package manager
+# 1. Node 24+ (LTS) — your distro's package or https://nodejs.org
 node --version        # check it's ≥ 24
 
 # 2. Get the source — either clone it:
@@ -29,28 +40,23 @@ git clone https://github.com/XanthiaJo/BOLLOCKS.git
 cd BOLLOCKS
 #    …or grab the -source.zip from the latest GitHub release and unzip it
 
-# 3. Install (no real dependencies — this just runs housekeeping)
+# 3. Install (no real dependencies — housekeeping only)
 npm install
 
 # 4. Run
 npm start           # → http://localhost:8100
 ```
 
-That's it. Everything it creates — the database, avatars, backgrounds — lands in `data/` inside the folder. Stop it with Ctrl+C; `npm start` to bring it back.
+That's it. Everything it creates lands in `data/` inside the folder. Ctrl+C to stop; `npm start` brings it back.
 
-## Option B — the offline Docker bundle
+**Alternatively** — build a standalone binary for your arch too: `node scripts/make-exe.mjs --node <downloaded-node-binary>` produces a single portable `bollocks` file. Or use the Docker paths below.
 
-Each GitHub release ships `bollocks-<ver>-docker.zip`: the container **image inside the zip** — no registry pull, no build. You still need Docker (Docker Desktop on Windows/macOS, engine+compose on Linux).
+## Docker (any OS)
 
-1. Unzip it
-2. `./install.sh` (Linux/macOS) or `.\install.ps1` (Windows)
-3. http://localhost:8100
+Two ways, both need Docker Desktop (Windows/macOS) or engine+compose (Linux):
 
-Data persists in a `bollocks-data` docker volume, so a newer bundle upgrades in place — unzip elsewhere, run its installer, the volume carries forward.
-
-## Option C — docker compose from source
-
-The repo's own `Dockerfile`/`docker-compose.yml` build and run it (`docker compose up -d`), with an optional `stt` profile that adds a Whisper speech-to-text sidecar.
+- **Offline bundle** — releases ship `bollocks-<ver>-docker.zip` with the image *inside* (no registry pull, no build): unzip, run `./install.sh` or `.\install.ps1` → http://localhost:8100. Data persists in a `bollocks-data` volume; a newer bundle's installer upgrades in place.
+- **Compose from source** — the repo's `Dockerfile`/`docker-compose.yml` build and run it (`docker compose up -d`), with an optional `--profile stt` Whisper speech-to-text sidecar.
 
 ## First run
 
@@ -65,13 +71,15 @@ To get actual replies: sign in → **Connection** → add an OpenAI-compatible A
 | Variable | Default | Purpose |
 |---|---|---|
 | `PORT` | `8100` | Listen port |
-| `BOLLOCKS_DATA` | `./data` | Where the DB + avatars + backgrounds live |
+| `BOLLOCKS_DATA` | `./data` (or beside the exe) | Where the DB + avatars + backgrounds live |
 | `BOLLOCKS_SEED` | `1` | Set `0` to skip the demo seed on first run |
 | `BOLLOCKS_STT_URL` | — | Whisper-style `/v1/audio/transcriptions` endpoint; enables the dictation mic |
 
 ## Updating
 
-The version badge at the bottom of the sidebar checks for updates and can pull one into a running server. Otherwise: `git pull` + restart, or run the next release's docker bundle installer (the volume carries your data).
+- **Standalone exe/binary** — download the new file, drop it beside your `data/` (in-app self-update is disabled by design — the app lives inside the binary).
+- **Source install** — the version badge at the bottom of the sidebar checks for updates and can pull one into a running server, or `git pull` + restart.
+- **Docker bundle** — run the next release's installer; the volume carries your data.
 
 ## LAN & exposure notes
 
