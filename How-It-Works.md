@@ -4,7 +4,7 @@ Five ideas explain almost everything in BOLLOCKS.
 
 ## 1. The server is the storyteller, not your browser
 
-Your browser is a thin shell. The **server** owns the chat history, the database, the LLM connection, and all memory processing. Every AI reply is built and sent by the server; your API key never reaches other people's clients, and everyone in a room sees the same conversation.
+Your browser is just a window — the clever part is the **one computer running BOLLOCKS**. It keeps the chat history, all the characters, and the link to the AI, and it is what actually writes every reply. Everyone in a room sees the same conversation, and nobody else ever sees your AI key.
 
 ```mermaid
 flowchart LR
