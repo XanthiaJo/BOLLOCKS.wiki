@@ -10,6 +10,8 @@ A **memory profile** is a named preset of smart-memory settings that rooms follo
 
 ## The knobs, grouped
 
+![The Budgets accordion — per-block token caps](shots/memsettings-budgets.png)
+
 **The writer** (how it runs)
 - *Generation budget* — max tokens the writer may produce per run (default 2000; `0` = unlimited, can be slow/pricey).
 - *Show activity indicator* — a snackbar in chat when the writer runs. Great for checking it's alive.

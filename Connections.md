@@ -27,6 +27,8 @@ The profile flagged **active** is your default generation connection. A characte
 
 ## Injection profiles
 
+![Injection profiles — prompt assembly presets](shots/connection-injection.png)
+
 An **injection profile** controls *how* the prompt is assembled:
 
 - **Current time** — injects the date/time and how long ago the last message was, right before the reply. Bots get a sense of "it's 2am, we said goodnight an hour ago".

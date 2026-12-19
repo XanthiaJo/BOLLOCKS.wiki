@@ -29,6 +29,8 @@ You land on the **Chat** page. Nothing replies yet — the server doesn't know w
 
 ## 3. Make a character
 
+![The character wizard](shots/character-wizard.png)
+
 1. Go to **Characters** → **New character**.
 2. The creation wizard steps you through the friendly version — name, personality sliders, a few setup questions, and a first message. You can always switch to the raw text fields later; both edit the same card.
 3. Give it a short description like *"Sir Rackington is a pedantic animated suit of armour who keeps the house ledger."* — that's enough to start.

@@ -8,6 +8,8 @@ A **lorebook** is a filing cabinet of lore the AI only opens when it's relevant.
 
 ## Books, entries, keywords
 
+![A lorebook and its keyworded entries](shots/world-book.png)
+
 - **Books** are the containers. A chat room links to **at most one book** — pick it in the room's Options → *World*.
 - Each **entry** in a book has:
   - **Title / comment** — for your reference only
@@ -18,7 +20,11 @@ A **lorebook** is a filing cabinet of lore the AI only opens when it's relevant.
   - **Enabled** — per-entry off switch
   - **Order** — sorting knob when several entries fire at once
 
+![Editing an entry — keywords, secondary keys, always-on](shots/world-entry.png)
+
 ## Places
+
+![The Places tab — guided set dressing](shots/world-places.png)
 
 The **Places** tab is a guided editor for set-dressing that doesn't move: rooms, buildings, pockets of furniture. You give the place a name and list its items; the server compiles it into an entry like *"The kitchen contains a kettle, a Rancilio espresso machine, a suspicious pizza."* — the place name **and every item name** become keywords automatically.
 

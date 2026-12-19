@@ -6,6 +6,8 @@ A **character** in BOLLOCKS is a *card*: a sheet of text fields the server turns
 
 ## The fields
 
+![The new-character wizard, step 1](shots/character-wizard.png)
+
 | Field | What it does |
 |---|---|
 | **Name** | Their speaking name. Messages from them show it; in *named* trigger rooms it's what summons them. |

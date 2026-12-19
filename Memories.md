@@ -24,6 +24,8 @@ A manual memory can be **shared with the room** or attached to a **specific char
 
 ## The memory-writer pipeline
 
+![The Smart tab — extracted memories](shots/memories-smart.png)
+
 When a room has a memory profile set (Options → *Smart memory*):
 
 1. Every **N new messages** (default 10), the writer reads the new span.
@@ -36,6 +38,8 @@ Stored memories then surface inside replies when their triggers match — that's
 All the knobs — which model runs the writer, how often, token budgets — live in the room's [Memory Profile](Memory-Profiles). **The writer is off until the profile's extraction connection is set** — it's the single required field.
 
 ## Manual tools
+
+![Writing a manual memory](shots/memory-new.png)
 
 - **New memory** on the Memories page writes one by hand, with optional triggers.
 - **Dedupe** retires event memories a newer telling replaces — old versions collapse under the new one's history instead of stacking duplicates.
