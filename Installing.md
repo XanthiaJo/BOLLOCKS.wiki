@@ -2,6 +2,18 @@
 
 BOLLOCKS is a single Node.js server with **zero npm dependencies** and a built-in SQLite database (`node:sqlite`) — no build step, no external database, nothing to compile. You need **Node.js 24 or newer**, or Docker.
 
+## Option 0 — the standalone exe (easiest)
+
+Starting with the release that ships it, each GitHub release carries **`bollocks-<ver>-windows-x64.exe`** — the *entire app plus the Node runtime in one file*. No install, no Docker, no prerequisites:
+
+1. Download the exe, put it anywhere
+2. Double-click it — a console window opens saying it's running, and your browser opens to http://localhost:8100
+3. Keep the console window open while you use it
+
+Your data lives in a `data/` folder created next to the exe. To update, download the new exe and drop it beside the old `data/` — everything carries over. (In-app self-update is disabled in this build by design — the app files live inside the exe.)
+
+The same build works for Linux/macOS via `node scripts/make-exe.mjs --node <downloaded-node-binary>`, but Windows x64 is the shipped target.
+
 ## Option A — plain Node.js (no Docker)
 
 The simplest install: four commands.
