@@ -25,6 +25,8 @@ Only **name** really matters to start; an evocative one-paragraph description ca
 
 ## Guided vs raw
 
+![The advanced editor — every card field, collapsible](shots/character-raw.png)
+
 The editor has two modes over the same text:
 
 - **Guided** — trait sliders (shy↔confident, serious↔playful, …), chip lists for likes/dislikes/hobbies/speech quirks, and dialogue rows for examples. It compiles everything into the card's text fields.
@@ -41,6 +43,8 @@ You appear in rooms through a card too. On the Characters page, the **★** butt
 **Import card…** accepts a character `.png` (ST v1/v2) — description, personality, scenario, greeting, and example dialogue all come across, plus the picture as the avatar. Exports work the other way too, so cards stay portable.
 
 ## The References panel
+
+![References — everywhere Wren is mentioned](shots/character-refs.png)
 
 On a card's page, *References* lists every place the character is mentioned — rooms they're in, memories about them, world entries naming them. Handy before deleting or for a quick "where has Buddy been seen" audit.
 

@@ -25,6 +25,8 @@ The key is stored server-side and only ever sent to the LLM provider — never t
 
 ## Who can edit things?
 
+![The Admin page — user management](shots/admin.png)
+
 - Cards, API/injection profiles, memory profiles: **their owner** only.
 - Rooms: the **room owner** controls membership and settings; `/ruling` is owner-only too.
 - Memories: shared ones follow room access; per-card memories belong to the card's owner.

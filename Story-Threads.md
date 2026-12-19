@@ -18,6 +18,8 @@ Without threads, a long storyline lives only as loose memories that may or may n
 
 ## Managing threads
 
+![Editing a thread — title plus current beat](shots/stories-edit.png)
+
 - **New thread** — create one manually with a title and optional current-beat summary.
 - Open threads are capped per room (the profile's *max tracked arcs* — 0 disables smart thread tracking entirely).
 - Closing is a button on the thread; the consolidation pass runs in the background and the summary lands on the thread itself.

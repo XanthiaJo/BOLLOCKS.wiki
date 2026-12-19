@@ -18,6 +18,8 @@ You land on the **Chat** page. Nothing replies yet — the server doesn't know w
 
 ## 2. Add a connection
 
+![The Connection page](shots/connection.png)
+
 1. Go to **Connection** in the top nav.
 2. New profile → fill in:
    - **API URL** — the provider's `/v1` base, e.g. `https://openrouter.ai/api/v1`
@@ -45,6 +47,8 @@ Have a SillyTavern character card (`.png`)? **Import card…** reads it straight
 3. In the **AI trigger** dropdown, leave it on **Manual only** for now — that means AI characters only speak when you ask them to.
 
 ## 5. Get a reply
+
+![Your first reply, in the room](shots/chat.png)
 
 Type a message and hit **Send**. Then press **NPC ▸** next to the input and pick your character — the server builds their prompt (card + world + memories + recent chat) and they reply in the room.
 

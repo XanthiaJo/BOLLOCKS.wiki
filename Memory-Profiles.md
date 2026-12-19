@@ -10,6 +10,8 @@ A **memory profile** is a named preset of smart-memory settings that rooms follo
 
 ## The knobs, grouped
 
+![Extraction settings — the default prompt revealed](shots/memsettings-prompt.png)
+
 ![The Budgets accordion — per-block token caps](shots/memsettings-budgets.png)
 
 **The writer** (how it runs)

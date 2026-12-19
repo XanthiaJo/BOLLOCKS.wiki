@@ -30,6 +30,8 @@ Under the input box:
 
 Every button but **Send** is toggleable — **Options → Composer** hides the emoji picker, read-aloud, dictation mic, and NPC ▸ per device (this browser or phone only), plus an *Enter key sends* switch.
 
+![The emoji picker](shots/chat-emoji.png)
+
 Typing `/` opens the **command palette**:
 
 - **`/roll NdS±K [vs TARGET]`** — the *server* rolls dice and posts the outcome (e.g. `/roll 1d20+4 vs 15`). For contested "does it work?" moments.
@@ -38,6 +40,8 @@ Typing `/` opens the **command palette**:
 ![The / command palette](shots/chat-palette.png)
 
 ## Messages
+
+![Editing a message in place — swipes beside it](shots/chat-edit.png)
 
 Hover a message for inline controls:
 
