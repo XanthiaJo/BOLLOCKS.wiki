@@ -12,7 +12,9 @@ Starting with the release that ships it, each GitHub release carries **`bollocks
 
 Your data lives in a `data/` folder created next to the exe. To update, download the new exe and drop it beside the old `data/` — everything carries over. (In-app self-update is disabled in this build by design — the app files live inside the exe.)
 
-The same build works for Linux/macOS via `node scripts/make-exe.mjs --node <downloaded-node-binary>`, but Windows x64 is the shipped target.
+**Mac:** releases also ship `bollocks-<ver>-macos-arm64.zip` (Apple Silicon) and `-x64.zip` (Intel). Unzip, then the first launch needs a one-time bypass — right-click → **Open** → **Open Anyway**, or `xattr -d com.apple.quarantine bollocks` in Terminal. Full instructions are in the zip's READ-ME-FIRST.txt. A Terminal window opens and the browser goes to the app; data lands in `data/` beside it.
+
+Anyone can build for another OS/arch locally: `node scripts/make-exe.mjs --node <downloaded-node-binary>`.
 
 ## Option A — plain Node.js (no Docker)
 
