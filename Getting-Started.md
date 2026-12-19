@@ -1,5 +1,7 @@
 # Getting Started
 
+![The sign-in page](shots/login.png)
+
 This page takes you from "just installed / just got a login" to your first AI reply. It assumes you've never used a roleplay or character-chat system — every jargon term gets explained.
 
 ## What you'll need

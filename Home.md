@@ -1,5 +1,7 @@
 # B.O.L.L.O.C.K.S.
 
+![The chat page](shots/chat.png)
+
 **BOLLOCKS** (*Bots' Own Lore Logic & Open Chat Konversation System*) is a group-chat server where you and AI characters share the same room. You write as yourself (or a persona), the AI characters reply in their own voices, and the server keeps track of what everyone remembers.
 
 Think of it as a chatroom that's also a shared story — humans and bots in one conversation, with long-term memory and an ongoing sense of scene.

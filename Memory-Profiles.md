@@ -1,5 +1,7 @@
 # Memory Profiles
 
+![Editing a memory profile](shots/memsettings.png)
+
 A **memory profile** is a named preset of smart-memory settings that rooms follow. Edit them on the **Memory profiles** page; assign one to a room under Options → *Smart memory*. Several rooms can share a profile — tweak once, applies everywhere.
 
 ## The one required field

@@ -1,5 +1,7 @@
 # Memories
 
+![The Memories page](shots/memories.png)
+
 BOLLOCKS characters can genuinely remember — past conversations, events, preferences, grudges — via two kinds of memory:
 
 - **Manual** — facts you write yourself (*"Fig hates the colour green"*). Permanent and exactly as written.

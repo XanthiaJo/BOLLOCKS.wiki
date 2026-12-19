@@ -1,5 +1,7 @@
 # Chatting
 
+![A room in action](shots/chat.png)
+
 The **Chat** page is home: room list on the left, conversation in the middle, and a right sidebar with three tabs — **Members**, **Options**, **Debug**.
 
 ## Rooms and members

@@ -1,5 +1,7 @@
 # Characters
 
+![The character editor](shots/character-editor.png)
+
 A **character** in BOLLOCKS is a *card*: a sheet of text fields the server turns into a system prompt whenever that character speaks. Cards are user-owned — you edit yours, other people can't.
 
 ## The fields

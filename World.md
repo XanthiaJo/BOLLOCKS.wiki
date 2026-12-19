@@ -1,5 +1,7 @@
 # World — lorebooks & places
 
+![The World page](shots/world.png)
+
 A **lorebook** is a filing cabinet of lore the AI only opens when it's relevant. Instead of stuffing every fact into every prompt, you write entries tied to **keywords** — an entry is injected only when one of its keywords shows up in recent chat. Say "drowned forest" and the forest's entry appears; never mention it and it costs zero tokens.
 
 (If you've used SillyTavern: it's the same idea as a World Info book.)

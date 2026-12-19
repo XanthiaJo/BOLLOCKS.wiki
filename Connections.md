@@ -1,5 +1,7 @@
 # Connections
 
+![Editing a connection profile](shots/connection.png)
+
 Everything AI in BOLLOCKS goes through an **API profile**: a saved OpenAI-compatible endpoint + model + key. Replies, the memory-writer, and story summaries each run on whichever profile they're pointed at — they don't have to share.
 
 ## The Connection page

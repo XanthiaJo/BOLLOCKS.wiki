@@ -1,5 +1,7 @@
 # Story Threads (arcs)
 
+![The Stories page](shots/stories.png)
+
 A **story thread** is a named, tracked plotline — *"The missing map"*, *"The Alarm Lockout"*. Threads let the AI hold an ongoing storyline the way a person would: it knows what's underway, keeps nudging it forward, and can look back on it once it's done.
 
 The **Stories** page lists them per room in two tabs — **Manual** (opened by you) and **Smart** (opened by the memory-writer).
