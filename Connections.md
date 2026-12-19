@@ -28,4 +28,18 @@ The profile flagged **active** is your default generation connection. A characte
 An **injection profile** controls *how* the prompt is assembled:
 
 - **Current time** — injects the date/time and how long ago the last message was, right before the reply. Bots get a sense of "it's 2am, we said goodnight an hour ago".
-- **Prompt order** — reorders the p
+- **Prompt order** — reorders the prompt's named sections. The default is cache-friendly (stable card text first, fast-changing bits last); moving a section below *Chat history* injects it right before the reply.
+
+One injection profile is `active` at a time per user; it applies to all your generations.
+
+## Which pass uses which connection
+
+| Pass | Connection |
+|---|---|
+| **Replies** | The character's pinned profile, else your active profile |
+| **Memory extraction** | The room's memory profile's *extraction profile* — **required**, no fallback |
+| **Scene state** | Same extraction profile |
+| **Sweep + story summaries** | The profile's own pick, falling back to extraction |
+| **Speech-to-text** | Not an API profile — the `BOLLOCKS_STT_URL` server env var |
+
+The memory profiles must belong to the **room's owner** — you can't spend someone else's key.
