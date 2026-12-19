@@ -45,7 +45,7 @@ The whole UI is responsive — install it as a PWA (browser menu → *Install ap
 
 ## How do updates work?
 
-The version badge (bottom of the sidebar) checks for updates. Pulling an update applies the new code to the running server. Releases ship on GitHub with a docker bundle, source zip, and the Android APK.
+The version badge (bottom of the sidebar) checks for updates. Pulling an update applies the new code to the running server. Releases ship on GitHub with a docker bundle, source zip, and the Android APKs (the browser-shell client and the phone-as-host server).
 
 ## Multiple people on one server?
 
