@@ -25,7 +25,7 @@ Bonus: you get **HTTPS** — traffic is encrypted to Cloudflare and inside the t
 
 ## Option 3 — A machine that's already on the internet
 
-Rent a small cloud VPS (a few dollars a month), install BOLLOCKS on it exactly as the [Installing](Installing) page says, and it is on the internet by nature. Same warnings as any public instance below — put it behind HTTPS or a tunnel too if you can. Costs money but needs nothing at your house and runs 24/7.
+Rent a small cloud VPS (a few quid a month), install BOLLOCKS on it exactly as the [Installing](Installing) page says, and it is on the internet by nature. Same warnings as any public instance below — put it behind HTTPS or a tunnel too if you can. Costs money but needs nothing at your house and runs 24/7.
 
 ## Option 4 — Port forwarding: the old-school way *(last resort)*
 
