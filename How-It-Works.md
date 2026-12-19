@@ -6,6 +6,8 @@ Five ideas explain almost everything in BOLLOCKS.
 
 Your browser is just a window — the clever part is the **one computer running BOLLOCKS**. It keeps the chat history, all the characters, and the link to the AI, and it is what actually writes every reply. Everyone in a room sees the same conversation, and nobody else ever sees your AI key.
 
+A note on who pays: each AI reply is made by the key of *whoever owns that character* — so your characters spend your quota wherever they chat, a friend's character in your room spends theirs, and human messages cost nothing. The memory-writer is the exception: in rooms you own it uses *your* connection (see [Memory Profiles](Memory-Profiles)).
+
 ```mermaid
 flowchart LR
     subgraph everyone["Everyone joins in a browser — nothing to install"]
