@@ -27,9 +27,9 @@ Bonus: you get **HTTPS** — traffic is encrypted to Cloudflare and inside the t
 
 Rent a small cloud VPS (a few quid a month), install BOLLOCKS on it exactly as the [Installing](Installing) page says, and it is on the internet by nature. Costs money but needs nothing at your house and runs 24/7.
 
-Two extras it really needs:
+Two extras it really needs — you can technically share the VPS's bare IP, but don't:
 
-- **A domain name** — ~£10 a year from any registrar (Namecheap, Cloudflare, etc.). Point it at the VPS's IP and friends type `chat.yourname.co.uk` instead of a bare IP address.
+- **A domain name** — ~£10 a year from any registrar (Namecheap, Cloudflare, etc.). Point it at the VPS's IP and friends type `chat.yourname.co.uk` instead of a string of numbers. This is also what unlocks the next bit: you **can't get a free SSL cert for a bare IP**, so without a domain you're stuck sending logins in the clear.
 - **An SSL certificate** — highly recommended, and free from [Let's Encrypt](https://letsencrypt.org). The painless way is to put **Caddy** in front of BOLLOCKS: it fetches and renews the cert by itself, so `https://` just works. certbot + nginx does the same job with more faff.
 
 Without the cert, logins and chat travel as plain postcards — same warning as every public option below.
