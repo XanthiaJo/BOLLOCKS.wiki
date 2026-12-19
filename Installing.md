@@ -32,58 +32,6 @@ A Terminal window opens and your browser goes to http://localhost:8100 — keep 
 
 ## Linux
 
-**Easiest — plain Node.js**, which is the app's native habitat:
+**Easiest — the portable binary.** Releases ship `bollocks-<ver>-linux-x64.zip`: unzip, then double-click **BOLLOCKS.desktop** (or run `./bollocks`) — a terminal opens and your browser goes to http://localhost:8100. Data lands in `data/` beside it.
 
-```bash
-# 1. Node 24+ (LTS) — your distro's package or https://nodejs.org
-node --version        # check it's ≥ 24
-
-# 2. Get the source — either clone it:
-git clone https://github.com/XanthiaJo/BOLLOCKS.git
-cd BOLLOCKS
-#    …or grab the -source.zip from the latest GitHub release and unzip it
-
-# 3. Install (no real dependencies — housekeeping only)
-npm install
-
-# 4. Run
-npm start           # → http://localhost:8100
-```
-
-That's it. Everything it creates lands in `data/` inside the folder. Ctrl+C to stop; `npm start` brings it back.
-
-**Or build a binary for another arch:** `node scripts/make-exe.mjs --node <downloaded-node-binary>`. Docker paths below.
-
-## Docker (any OS)
-
-Two ways, both need Docker Desktop (Windows/macOS) or engine+compose (Linux):
-
-- **Offline bundle** — releases ship `bollocks-<ver>-docker.zip` with the image *inside* (no registry pull, no build): unzip, run `./install.sh` or `.\install.ps1` → http://localhost:8100. Data persists in a `bollocks-data` volume; a newer bundle's installer upgrades in place.
-- **Compose from source** — the repo's `Dockerfile`/`docker-compose.yml` build and run it (`docker compose up -d`), with an optional `--profile stt` Whisper speech-to-text sidecar.
-
-## First run
-
-Unless told otherwise, the server **seeds a demo** so there's something to click immediately: users `admin` (the site admin), `alice`, `bob`, `carol` — all password `changeme` — plus a chat called *The House* with a character in it.
-
-> **Change the seeded passwords** (Profile settings → Change password), or skip the demo entirely with `BOLLOCKS_SEED=0` and register your own account — the first registered user becomes admin.
-
-To get actual replies: sign in → **Connection** → add an OpenAI-compatible API profile → see [Getting Started](Getting-Started).
-
-## Environment variables
-
-| Variable | Default | Purpose |
-|---|---|---|
-| `PORT` | `8100` | Listen port |
-| `BOLLOCKS_DATA` | `./data` (or beside the exe) | Where the DB + avatars + backgrounds live |
-| `BOLLOCKS_SEED` | `1` | Set `0` to skip the demo seed on first run |
-| `BOLLOCKS_STT_URL` | — | Whisper-style `/v1/audio/transcriptions` endpoint; enables the dictation mic |
-
-## Updating
-
-- **Standalone exe/binary** — download the new file, drop it beside your `data/` (in-app self-update is disabled by design — the app lives inside the binary).
-- **Source install** — the version badge at the bottom of the sidebar checks for updates and can pull one into a running server, or `git pull` + restart.
-- **Docker bundle** — run the next release's installer; the volume carries your data.
-
-## LAN & exposure notes
-
-It's built for the LAN — plain HTTP is fine between friends on a network. If you expose it beyond that, put it behind a reverse proxy with TLS; the login gate is session-based but credentials travel as plain HTTP otherwise. To reach it from other machines just share `http://<server-ip>:8100`.
+**Alternatively — plain Node.js**, the app's native habitat:
