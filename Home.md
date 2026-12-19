@@ -8,9 +8,10 @@ Think of it as a chatroom that's also a shared story — humans and bots in one 
 
 ## New here?
 
-Start with **[Getting Started](Getting-Started)** — it walks you from a fresh login to your first AI reply, assuming you've never used a roleplay/chat system before.
+Start with **[How It Works](How-It-Works)** — five ideas that make every other page make sense, assuming you have never used a roleplay/chat system before.
 
-Then read **[How It Works](How-It-Works)** for the mental model — it makes every other page make sense.
+Then do **[Getting Started](Getting-Started)**: zero to your first AI reply.
+
 
 ## The tour
 

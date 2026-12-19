@@ -6,6 +6,27 @@ Five ideas explain almost everything in BOLLOCKS.
 
 Your browser is a thin shell. The **server** owns the chat history, the database, the LLM connection, and all memory processing. Every AI reply is built and sent by the server; your API key never reaches other people's clients, and everyone in a room sees the same conversation.
 
+```mermaid
+flowchart LR
+    subgraph players["Players — nothing to install"]
+        U1["Browser — the host"]
+        U2["Browser — friend on the LAN"]
+        U3["Browser — a phone"]
+    end
+    subgraph host["The ONE machine that runs BOLLOCKS"]
+        SRV["BOLLOCKS server<br/>(exe · npm start · Docker)"]
+        DB[("data/ — chats, cards,<br/>memories, images")]
+        SRV --- DB
+    end
+    AI["LLM provider<br/>(any OpenAI-compatible API)"]
+
+    U1 <-->|"chat + live updates"| SRV
+    U2 <-->|"chat + live updates"| SRV
+    U3 <-->|"chat + live updates"| SRV
+    SRV -->|"prompt = card + world +<br/>memories + recent chat"| AI
+    AI -->|"reply text"| SRV
+```
+
 ## 2. A room is a cast, not a channel
 
 A chat room has **members**: humans (via their *persona* card) and AI characters (cards added from the picker). Who's in the room decides who can speak — and each AI sees "the other characters present" in its prompt, so they can talk *about and to* each other.

@@ -1,9 +1,9 @@
 **[Home](Home)**
 
 *Start here*
+- [How It Works](How-It-Works)
 - [Installing](Installing)
 - [Getting Started](Getting-Started)
-- [How It Works](How-It-Works)
 
 *Using it*
 - [Characters](Characters)

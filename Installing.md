@@ -10,6 +10,27 @@ So the real question is not "what do I install on" but "which one machine keeps 
 - **Your own PC** — simplest. Double-click the exe when you want to play; your browser opens to `localhost:8100`. Friends on the same Wi-Fi can join via `http://<your-ip>:8100` while it is running. Close the console window and the world sleeps until next time — nothing is lost, it is just off.
 - **A machine that stays on** — an old laptop in a closet, a home server/NAS, a cloud VPS. Same program, just left running: the chat is up 24/7, people drop in whenever, and phones/tablets join from anywhere. This is all "server" means here — not special hardware, just a machine you do not switch off.
 
+```mermaid
+flowchart LR
+    subgraph players["Players — nothing to install"]
+        U1["Browser — the host"]
+        U2["Browser — friend on the LAN"]
+        U3["Browser — a phone"]
+    end
+    subgraph host["The ONE machine that runs BOLLOCKS"]
+        SRV["BOLLOCKS server<br/>(exe · npm start · Docker)"]
+        DB[("data/ — chats, cards,<br/>memories, images")]
+        SRV --- DB
+    end
+    AI["LLM provider<br/>(any OpenAI-compatible API)"]
+
+    U1 <-->|"chat + live updates"| SRV
+    U2 <-->|"chat + live updates"| SRV
+    U3 <-->|"chat + live updates"| SRV
+    SRV -->|"prompt = card + world +<br/>memories + recent chat"| AI
+    AI -->|"reply text"| SRV
+```
+
 Either way the experience is identical — even the host plays through a browser tab. And on phones/tablets there is no app to install at all: open the address, optionally *Add to Home Screen* for an app icon.
 
 ## Windows
