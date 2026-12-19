@@ -52,7 +52,7 @@ npm start           # → http://localhost:8100
 
 That's it. Everything it creates lands in `data/` inside the folder. Ctrl+C to stop; `npm start` brings it back.
 
-**Alternatively** — build a standalone binary for your arch too: `node scripts/make-exe.mjs --node <downloaded-node-binary>` produces a single portable `bollocks` file. Or use the Docker paths below.
+**Or build a binary for another arch:** `node scripts/make-exe.mjs --node <downloaded-node-binary>`. Docker paths below.
 
 ## Docker (any OS)
 
