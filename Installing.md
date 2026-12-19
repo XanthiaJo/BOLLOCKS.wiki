@@ -8,6 +8,7 @@ Only **one** machine ever runs BOLLOCKS — it owns everything: the chat history
 So the real question is not "what do I install on" but "which one machine keeps it running":
 
 - **Your own PC** — simplest. Double-click the exe when you want to play; your browser opens to `localhost:8100`. Friends on the same Wi-Fi can join via `http://<your-ip>:8100` while it is running. Close the console window and the world sleeps until next time — nothing is lost, it is just off.
+- **Your Android phone** — the server APK makes the phone itself the host: install it, tap Start, and everyone on the Wi-Fi joins from their browsers. The only option that fits in a pocket; the catch is battery while it hosts.
 - **A machine that stays on** — an old laptop in a closet, a home server/NAS, a cloud VPS. Same program, just left running: the chat is up 24/7, people drop in whenever, and phones/tablets join from anywhere. This is all "server" means here — not special hardware, just a machine you do not switch off.
 
 ```mermaid
@@ -88,6 +89,23 @@ Two ways, both need Docker Desktop (Windows/macOS) or engine+compose (Linux):
 
 - **Offline bundle** — releases ship `bollocks-<ver>-docker.zip` with the image *inside* (no registry pull, no build): unzip, run `./install.sh` or `.\install.ps1` → http://localhost:8100. Data persists in a `bollocks-data` volume; a newer bundle's installer upgrades in place.
 - **Compose from source** — the repo's `Dockerfile`/`docker-compose.yml` build and run it (`docker compose up -d`), with an optional `--profile stt` Whisper speech-to-text sidecar.
+
+## Android (experimental)
+
+> ⚠️ Brand new and barely tested — the packaged runtime is verified, real-device reports welcome.
+
+The phone *is* the host. Releases ship **`bollocks-<ver>-server.apk`** — a separate app from the client-shell APK — with its own bundled Node runtime, so the whole server runs on the device itself. No PC involved at all.
+
+1. Download the APK onto the phone and sideload it (Android will ask to allow "install unknown apps" for your browser or file manager)
+2. Open it and tap **Start** — the screen shows the server status, a live log, and the LAN address `http://<phone-ip>:8100`
+3. Everyone on the same Wi-Fi opens that address in a browser — including you, via the app's **Open in browser** button
+
+Things to know:
+
+- **It survives screen-off** because it runs as a foreground service (the persistent notification is the price) — and that plus the wake lock means it **drains battery**; tap Stop when you're done hosting
+- **~120 MB installed** — it carries Node inside; debug-signed APK, sideloaded like the client app
+- **Uninstalling deletes your world** — chat history, characters and memories live in the app's private storage, and Android wipes that on uninstall. Export/back up before you remove it
+- Needs a 64-bit phone on Android 8+ — effectively every modern one
 
 ## First run
 
