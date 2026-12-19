@@ -28,6 +28,7 @@ Then do **[Getting Started](Getting-Started)**: zero to your first AI reply.
 | [Memories](Memories) | Manual + automatic long-term memory |
 | [Story Threads](Story-Threads) | Named plot arcs the AI tracks and summarises |
 | [Memory Profiles](Memory-Profiles) | Tuning the memory-writer |
+| [Playing Online](Playing-Online) | Getting your instance onto the internet — and the risks |
 | [FAQ](FAQ) | "Why won't the AI reply?" and friends |
 
 ---

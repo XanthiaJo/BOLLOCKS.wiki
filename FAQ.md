@@ -50,3 +50,7 @@ The version badge (bottom of the sidebar) checks for updates. Pulling an update 
 ## Multiple people on one server?
 
 Yes — it's a multiplayer app. Admin → create accounts; each user brings their own personas, cards, and API profiles, and any mix of humans and bots can share a room. Whoever *owns the room* supplies the memory-writer's connection.
+
+## Can friends join from outside my Wi-Fi?
+
+Yes — that is the [Playing Online](Playing-Online) page: Tailscale (private, recommended), Cloudflare Tunnel (a real https link), a VPS, or port forwarding. Read the risks section before the last one — a public login page wants real passwords and HTTPS.

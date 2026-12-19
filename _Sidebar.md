@@ -6,6 +6,7 @@
 - [How It Works](How-It-Works)
 - [Installing](Installing)
 - [Getting Started](Getting-Started)
+- [Playing Online](Playing-Online)
 
 *Using it*
 - [Characters](Characters)

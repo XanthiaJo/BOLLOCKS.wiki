@@ -132,4 +132,4 @@ To get actual replies: sign in → **Connection** → add an OpenAI-compatible A
 
 ## LAN & exposure notes
 
-It's built for the LAN — plain HTTP is fine between friends on a network. If you expose it beyond that, put it behind a reverse proxy with TLS; the login gate is session-based but credentials travel as plain HTTP otherwise. To reach it from other machines just share `http://<server-ip>:8100`.
+It's built for the LAN — plain HTTP is fine between friends on a network; share `http://<server-ip>:8100` and they are in. Going **beyond** the Wi-Fi is its own topic with real trade-offs — see [Playing Online](Playing-Online) for the options (Tailscale, tunnels, port forwarding) and the risks that come with them.
