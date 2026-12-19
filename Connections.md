@@ -1,0 +1,31 @@
+# Connections
+
+Everything AI in BOLLOCKS goes through an **API profile**: a saved OpenAI-compatible endpoint + model + key. Replies, the memory-writer, and story summaries each run on whichever profile they're pointed at — they don't have to share.
+
+## The Connection page
+
+Two tabs: **Connection** (API profiles) and **Injection** (prompt-layout presets).
+
+### API profile fields
+
+| Field | What it is |
+|---|---|
+| **Profile name** | A label — "OpenRouter free", "Local llama", whatever helps you pick. |
+| **API URL** | The provider's OpenAI-compatible `/v1` base. e.g. `https://openrouter.ai/api/v1`, or `http://localhost:1234/v1` for a local server. |
+| **Model** | The model id to request. **Models ▾** lists what the endpoint offers and lets you filter. |
+| **API key** | Stored server-side; never sent to other clients. Blank on edit = keep the existing key. |
+| **Extra headers** | JSON or `Name: value` lines merged into every request — e.g. OpenRouter's `HTTP-Referer`. |
+| **Extra body** | JSON merged into every request body. Handy for provider quirks, e.g. `{"reasoning":{"enabled":false}}` to stop reasoning models burning budget on hidden thinking. |
+| **Context size** | The model's prompt-token cap — used for the "context full" threshold. `0` = unlimited. |
+| **Max response** | Token cap per reply. |
+
+The profile flagged **active** is your default generation connection. A character card can pin a different profile — the snarky goblin on a cheap model, the narrator on a fancy one.
+
+> Beginner note: "OpenAI-compatible" just means the service speaks the standard `/v1/chat/completions` API — OpenRouter, OpenAI, LM Studio, llama.cpp, text-generation-webui, Ollama, vLLM, and most hosted providers all do.
+
+## Injection profiles
+
+An **injection profile** controls *how* the prompt is assembled:
+
+- **Current time** — injects the date/time and how long ago the last message was, right before the reply. Bots get a sense of "it's 2am, we said goodnight an hour ago".
+- **Prompt order** — reorders the p

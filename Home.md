@@ -1,1 +1,26 @@
-Welcome to the BOLLOCKS wiki!
+# B.O.L.L.O.C.K.S.
+
+**BOLLOCKS** (*Bots' Own Lore Logic & Open Chat Konversation System*) is a group-chat server where you and AI characters share the same room. You write as yourself (or a persona), the AI characters reply in their own voices, and the server keeps track of what everyone remembers.
+
+Think of it as a chatroom that's also a shared story — humans and bots in one conversation, with long-term memory and an ongoing sense of scene.
+
+## New here?
+
+Start with **[Getting Started](Getting-Started)** — it walks you from a fresh login to your first AI reply, assuming you've never used a roleplay/chat system before.
+
+Then read **[How It Works](How-It-Works)** for the mental model — it makes every other page make sense.
+
+## The tour
+
+| Page | What it covers |
+|---|---|
+| [Getting Started](Getting-Started) | Zero to your first AI reply |
+| [How It Works](How-It-Works) | The mental model: who replies, what the AI can "see" |
+| [Characters](Characters) | Making AI characters (and your own persona) |
+| [Chatting](Chatting) | Rooms, members, triggers, swipes, dice, and the composer |
+| [Connections](Connections) | Pointing the server at an LLM (OpenRouter, local, etc.) |
+| [World](World) | Lorebooks and Places — lore the AI looks up on demand |
+| [Memories](Memories) | Manual + automatic long-term memory |
+| [Story Threads](Story-Threads) | Named plot arcs the AI tracks and summarises |
+| [Memory Profiles](Memory-Profiles) | Tuning the memory-writer |
+| [FAQ](FAQ) | "Why won't the AI reply?" and friends |
