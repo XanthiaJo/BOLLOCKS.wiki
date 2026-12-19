@@ -27,3 +27,7 @@ Then do **[Getting Started](Getting-Started)**: zero to your first AI reply.
 | [Story Threads](Story-Threads) | Named plot arcs the AI tracks and summarises |
 | [Memory Profiles](Memory-Profiles) | Tuning the memory-writer |
 | [FAQ](FAQ) | "Why won't the AI reply?" and friends |
+
+---
+
+*Looking under the hood?* This wiki is the friendly how-to-use guide. The technical docs — schema, prompt internals, design decisions — live in the repo: [docs/](https://github.com/XanthiaJo/BOLLOCKS/tree/dev/docs) and [AGENTS.md](https://github.com/XanthiaJo/BOLLOCKS/blob/dev/AGENTS.md).
