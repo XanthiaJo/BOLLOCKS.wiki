@@ -16,6 +16,9 @@ Your data lives in a `data/` folder created next to the exe. To update, drop the
 
 ## macOS
 
+> ⚠️ These builds are untested on real Mac hardware — feedback welcome.
+
+
 **Easiest — the portable binary.** Releases ship **`bollocks-<ver>-macos-arm64.zip`** (Apple Silicon — M1 and newer) and **`bollocks-<ver>-macos-x64.zip`** (Intel). Unzip it, then:
 
 - First launch needs a one-time bypass (macOS blocks unsigned downloads): **right-click `bollocks` → Open → Open Anyway**
