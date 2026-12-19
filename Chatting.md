@@ -26,6 +26,8 @@ Under the input box:
 | **🎤** | Dictate — records to the server's speech-to-text backend, transcript lands in the box. Only appears when an STT backend is configured server-side. |
 | **NPC ▸** | Pick a character → they generate a reply. |
 
+Every button but **Send** is toggleable — **Options → Composer** hides the emoji picker, read-aloud, dictation mic, and NPC ▸ per device (this browser or phone only), plus an *Enter key sends* switch.
+
 Typing `/` opens the **command palette**:
 
 - **`/roll NdS±K [vs TARGET]`** — the *server* rolls dice and posts the outcome (e.g. `/roll 1d20+4 vs 15`). For contested "does it work?" moments.
