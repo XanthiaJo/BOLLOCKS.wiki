@@ -12,23 +12,18 @@ So the real question is not "what do I install on" but "which one machine keeps 
 
 ```mermaid
 flowchart LR
-    subgraph players["Players — nothing to install"]
-        U1["Browser — the host"]
-        U2["Browser — friend on the LAN"]
-        U3["Browser — a phone"]
+    subgraph everyone["Everyone joins in a browser — nothing to install"]
+        U1["You"]
+        U2["A friend"]
+        U3["Someone on a phone"]
     end
-    subgraph host["The ONE machine that runs BOLLOCKS"]
-        SRV["BOLLOCKS server<br/>(exe · npm start · Docker)"]
-        DB[("data/ — chats, cards,<br/>memories, images")]
-        SRV --- DB
-    end
-    AI["LLM provider<br/>(any OpenAI-compatible API)"]
+    H["ONE computer runs BOLLOCKS<br/>and keeps everything:<br/>the chat, the characters, the memories"]
+    AI["The AI<br/>writes the characters replies"]
 
-    U1 <-->|"chat + live updates"| SRV
-    U2 <-->|"chat + live updates"| SRV
-    U3 <-->|"chat + live updates"| SRV
-    SRV -->|"prompt = card + world +<br/>memories + recent chat"| AI
-    AI -->|"reply text"| SRV
+    U1 <--> H
+    U2 <--> H
+    U3 <--> H
+    H <--> AI
 ```
 
 Either way the experience is identical — even the host plays through a browser tab. And on phones/tablets there is no app to install at all: open the address, optionally *Add to Home Screen* for an app icon.
