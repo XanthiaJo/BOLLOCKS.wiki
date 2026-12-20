@@ -7,14 +7,13 @@ This page takes you from "just installed / just got a login" to your first AI re
 ## What you'll need
 
 - **The server address** — wherever your BOLLOCKS install lives (e.g. `http://192.168.0.92:8100`).
-- **A login** — the first account ever registered becomes the admin; after that, an admin creates accounts from the Admin page.
+- **A login** — The default login is `user: admin | password: changeme`.
 - **An LLM to talk to** — BOLLOCKS doesn't include an AI brain. You point it at any *OpenAI-compatible* API: a paid/free service like [OpenRouter](https://openrouter.ai), OpenAI, or a local model server (LM Studio, llama.cpp, Ollama's OpenAI endpoint…). You'll need that service's **API URL** and an **API key**.
 
 ## 1. Sign in
 
-Open the server address in a browser and log in. (New install with zero users? The registration form is the bootstrap — the first account created is the admin.)
-
-You land on the **Chat** page. Nothing replies yet — the server doesn't know which AI to use.
+Open the server address in a browser and log in. You land on the **Chat** page. Nothing replies yet — the server doesn't know which AI to use.
+> New install with zero users? The registration form is the bootstrap — the first account created is the admin.
 
 ## 2. Add a connection
 
