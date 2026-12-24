@@ -123,8 +123,6 @@ To get actual replies: sign in → **Connection** → add an OpenAI-compatible A
 | `BOLLOCKS_DATA` | `./data` (or beside the exe) | Where the DB + avatars + backgrounds live |
 | `BOLLOCKS_SEED` | `1` | Set `0` to skip the demo seed on first run |
 | `BOLLOCKS_STT_URL` | — | Whisper-style `/v1/audio/transcriptions` endpoint; enables the dictation mic |
-| `BOLLOCKS_TAVILY_KEY` | — | Tavily API key — host-wide fallback for the `web_search` tool when the owner hasn't added a search backend |
-| `BOLLOCKS_SEARX_URL` | — | SearXNG base URL — same role; tried after Tavily |
 | `BOLLOCKS_CHATSWEEP_MS` | `60000` | How often the spontaneous-speech sweep considers idle chats |
 | `BOLLOCKS_NO_OPEN` | — | Set `1` to stop the server opening a browser window on start |
 | `BOLLOCKS_REPO` | `XanthiaJo/BOLLOCKS` | GitHub repo the version badge checks for updates — point at a fork to track that instead |
