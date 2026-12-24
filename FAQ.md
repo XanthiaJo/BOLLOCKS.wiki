@@ -6,7 +6,7 @@ Run down this checklist — it's almost always one of these:
 
 1. **Trigger mode** — if the room's AI trigger is *Manual only*, bots never speak on their own; use **NPC ▸** or switch the mode.
 2. **Is the character in the room?** Check Members → *In this chat*.
-3. **Connection** — is an API profile *active*? Does the card pin a different (broken) one? Test the model id — **Models ▾** on the Connection page lists what the endpoint actually offers.
+3. **Connection** — is an API profile *active*? Does the card pin a different (broken) one? Test the model id — **Models ▾** on Settings → Connections lists what the endpoint actually offers.
 4. **Named trigger, wrong name** — in *Only when named* mode, the message must contain the card's name or a nickname. Check the card's Nicknames field.
 5. **Talkativeness** — a member at 0% will never volunteer.
 6. **The request failed** — Debug tab → *Prompt log* shows the last 50 requests and their errors (`http 401`, truncated, etc.). An admin can also check the server console.
@@ -38,6 +38,14 @@ The key is stored server-side and only ever sent to the LLM provider — never t
 - Turn on **injection refresh** (skip memory blocks on some replies) and trim the injection budgets.
 - Cap the room's **max prompt tokens**.
 - Watch for reasoning models silently burning tokens — `{"reasoning":{"enabled":false}}` in *Extra body*.
+
+## I attached a picture — why is it a grey line?
+
+Images reach the AI as words: the moment you attach one, your bound **caption worker** (Tools → Chat images) describes it once, and the caption posts as a grey `image → …` line every model — and the catch-up recaps — can read. No worker bound = no attach button.
+
+## Can the AI look things up?
+
+Yes, with tools — bind `web_search` (needs a search backend) or `get_time` to a connection on the [Tools](Tools) page. You can also write custom HTTP tools there.
 
 ## Mobile?
 

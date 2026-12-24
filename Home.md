@@ -24,10 +24,13 @@ Then do **[Getting Started](Getting-Started)**: zero to your first AI reply.
 | [Characters](Characters) | Making AI characters (and your own persona) |
 | [Chatting](Chatting) | Rooms, members, triggers, swipes, dice, and the composer |
 | [Connections](Connections) | Pointing the server at an LLM (OpenRouter, local, etc.) |
+| [Tools](Tools) | What your models can call — search, clock, your own HTTP tools — and chat-image captions |
+| [Catch-up Recaps](Catch-up-Recaps) | "What did I miss" summaries when you reopen a chat |
 | [World](World) | Lorebooks and Places — lore the AI looks up on demand |
 | [Memories](Memories) | Manual + automatic long-term memory |
 | [Story Threads](Story-Threads) | Named plot arcs the AI tracks and summarises |
 | [Memory Profiles](Memory-Profiles) | Tuning the memory-writer |
+| [Chat Profiles](Chat-Profiles) | Behavior presets — spontaneous speech today |
 | [Playing Online](Playing-Online) | Getting your instance onto the internet — and the risks |
 | [FAQ](FAQ) | "Why won't the AI reply?" and friends |
 

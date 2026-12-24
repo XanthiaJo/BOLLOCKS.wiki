@@ -16,6 +16,8 @@ The **Chat** page is home: room list on the left, conversation in the middle, an
 
 The **AI trigger** dropdown (Members tab) sets the room's policy — see [How It Works](How-It-Works#3-the-ai-trigger-decides-when-bots-speak). In **Manual** mode the **NPC ▸** button in the composer picks a specific character and makes them reply right now.
 
+Bots can also *volunteer*: link a [chat profile](Chat-Profiles) in Options and a quiet room lets an AI member speak up unprompted after a lull — capped so they can't monologue forever.
+
 ## The composer
 
 Under the input box:
@@ -26,6 +28,7 @@ Under the input box:
 | **😀** | Emoji picker (desktop — can be hidden in Options). |
 | **🔇/🔊** | Reads AI replies aloud via the browser's speech synthesis. |
 | **🎤** | Dictate — records to the server's speech-to-text backend, transcript lands in the box. Only appears when an STT backend is configured server-side. |
+| **📎** | Attach a jpeg/png/webp (≤4MB) to your message — see *Chat images* below. Hidden until you've bound a caption worker on the [Tools](Tools) page. |
 | **NPC ▸** | Pick a character → they generate a reply. |
 
 Every button but **Send** is toggleable — **Options → Composer** hides the emoji picker, read-aloud, dictation mic, and NPC ▸ per device (this browser or phone only), plus an *Enter key sends* switch.
@@ -50,14 +53,22 @@ Hover a message for inline controls:
 - **✕** — delete
 - **🔊** — read that reply aloud
 
+Grey **system lines** sit between messages for anything that isn't speech: dice rolls and rulings, tool echoes (what a tool call returned), `image →` captions, catch-up recaps. Options → *Show system lines* hides any category per device — they're still posted for everyone else.
+
+## Chat images
+
+Attach a picture and it doesn't go to the model as pixels — the moment it's sent, your **caption worker** (a vision-capable connection you bind under [Tools](Tools)) describes it once, and the description posts as a grey `image → …` line. Every model then *reads* what the image is — reply models, the memory-writer, and catch-up recaps all see the same caption. The uploader's binding pays for the describe call.
+
 ## Chat settings (Options tab)
 
 ![The Options tab — chat settings and composer toggles](shots/chat-options.png)
 
 - **World** — link one lorebook to this room (see [World](World)).
 - **Smart memory** — which memory profile the room follows; `Disabled` = no memory-writer runs (see [Memories](Memories)).
+- **Chat profile** — which behavior preset the room follows — spontaneous speech today (see [Chat Profiles](Chat-Profiles)).
 - **Max prompt tokens** — cap on prompt size; oldest chat drops out first. `0` = unlimited.
 - **Chat background** — a backdrop image for the room.
+- **Show system lines** — per-device toggles for each grey-line category: dice & rulings, tool echoes, catch-up recaps, image captions, other system lines.
 - **Composer** — per-device toggles for the buttons above, plus Enter-to-send.
 
 ## The Debug tab
@@ -67,6 +78,10 @@ Hover a message for inline controls:
 - **Last saved memory** — the newest thing the memory-writer filed.
 - **Prompt use** — a per-block token breakdown of the last generation.
 - **Prompt log** — the room's last 50 LLM requests (reply, extraction, scene, sweep passes) with full request/response. The single best tool for "why did the bot say that?"
+
+## Coming back to a room
+
+Subscribe a room on the [Catch-up Recaps](Catch-up-Recaps) settings tab and opening it after time away posts a *"Catch-up for you — …"* line summarising everything you missed — one line to bullet points, on a cheap connection you pick.
 
 ## Little touches
 

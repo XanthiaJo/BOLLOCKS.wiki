@@ -65,4 +65,7 @@ The writer is completely independent of the reply model — different connection
 | **Canon** | A memory with no trigger keywords — *always* in the prompt |
 | **Story thread (arc)** | A named plotline; open ones stay in the prompt until resolved |
 | **Swipe** | An alternative version of an AI reply (the ‹ › arrows on messages) |
+| **Tool** | Something a model can call mid-reply (search, clock, custom HTTP) — result posts as a system line |
+| **Caption line** | `image → …` system line — how attached pictures reach text-only models |
+| **Catch-up recap** | A "what you missed" summary posted when you reopen a subscribed room |
 | **Token** | ~4 characters of text — the unit prompts and budgets are measured in |

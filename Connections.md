@@ -4,9 +4,9 @@
 
 Everything AI in BOLLOCKS goes through an **API profile**: a saved OpenAI-compatible endpoint + model + key. Replies, the memory-writer, and story summaries each run on whichever profile they're pointed at — they don't have to share.
 
-## The Connection page
+## The Connections page
 
-Two tabs: **Connection** (API profiles) and **Injection** (prompt-layout presets).
+**Settings → Connections** — two tabs: **Connection** (API profiles) and **Injection** (prompt-layout presets).
 
 ### API profile fields
 
@@ -20,8 +20,11 @@ Two tabs: **Connection** (API profiles) and **Injection** (prompt-layout presets
 | **Extra body** | JSON merged into every request body. Handy for provider quirks, e.g. `{"reasoning":{"enabled":false}}` to stop reasoning models burning budget on hidden thinking. |
 | **Context size** | The model's prompt-token cap — used for the "context full" threshold. `0` = unlimited. |
 | **Max response** | Token cap per reply. |
+| **Group** | Optional label that groups connections in the dropdown (e.g. *OpenRouter*, *Local*) — handy once you have several. |
 
 The profile flagged **active** is your default generation connection. A character card can pin a different profile — the snarky goblin on a cheap model, the narrator on a fancy one.
+
+What a connection may *do* is configured on the [Tools](Tools) page instead — which tools it's allowed to call, and whether it's your image-caption worker.
 
 > Worth doing before you paste a key: **set a spend limit on it at the provider.** Most services let you cap a key per month or hard-stop it at a balance (OpenRouter → *Keys*, OpenAI → *Limits*, etc.). BOLLOCKS can't enforce a budget itself — a lively room has no idea what it's spending, and the provider's cap is the one that actually stops the meter.
 
@@ -45,7 +48,11 @@ One injection profile is `active` at a time per user; it applies to all your gen
 | **Replies** | The character's pinned profile, else your active profile |
 | **Memory extraction** | The room's memory profile's *extraction profile* — **required**, no fallback |
 | **Scene state** | Same extraction profile |
-| **Sweep + story summaries** | The profile's own pick, falling back to extraction |
+| **Sweep** | The memory profile's own pick, falling back to extraction |
+| **Story close (summary + memory fold)** | The profile's arc pick, falling back to extraction |
+| **Tool calls** | Any connection the tool's *Usable by* list binds — see [Tools](Tools) |
+| **Image captions** | The uploader's bound *Caption worker* (Tools → Chat images) |
+| **Catch-up recaps** | The room's TLDR pick — see [Catch-up Recaps](Catch-up-Recaps) |
 | **Speech-to-text** | Not an API profile — the `BOLLOCKS_STT_URL` server env var |
 
 The memory profiles must belong to the **room's owner** — you can't spend someone else's key.

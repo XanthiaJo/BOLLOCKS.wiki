@@ -19,7 +19,7 @@ Open the server address in a browser and log in. You land on the **Chat** page. 
 
 ![The Connection page](shots/connection.png)
 
-1. Go to **Connection** in the top nav.
+1. Go to **Settings → Connections** in the top nav.
 2. New profile → fill in:
    - **API URL** — the provider's `/v1` base, e.g. `https://openrouter.ai/api/v1`
    - **Model** — click **Models ▾** to list what the endpoint offers, then pick or type one
@@ -56,3 +56,5 @@ That's the whole loop. From here you probably want:
 - **Reply to every message** or **Round-robin** in the AI trigger dropdown so characters talk without being poked → [Chatting](Chatting)
 - A **World** book so lore appears when its keywords come up → [World](World)
 - **Smart memory** so the characters actually remember things → [Memories](Memories)
+- **Catch-up recaps** so a busy room tells you what you missed → [Catch-up Recaps](Catch-up-Recaps)
+- **Tools** so characters can search the web or check the time → [Tools](Tools)

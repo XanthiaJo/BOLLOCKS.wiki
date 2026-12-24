@@ -35,7 +35,7 @@ A **memory profile** is a named preset of smart-memory settings that rooms follo
 - *Injection refresh every N AI messages* — skip the memory block on some replies to save tokens (1 = every reply).
 - *Unified injection* — on: one `Memories:` block; off: split into "what happened here" (shared) vs "what this character remembers" (personal).
 
-**Custom prompts** — the extraction and scene-state passes each take an optional override template; leave blank for the built-in defaults (there's a *show it* link to read them). See the repo's `docs/prompts.md` for every default prompt verbatim.
+**Custom prompts** — every LLM pass takes an optional override template: extraction, scene-state, sweep, thread-close (the chronicler summary), and member selection. Leave blank for the built-in defaults (each has a *show it* link to read it). See the repo's `docs/prompts.md` for every default prompt verbatim.
 
 **Sweep** — a periodic tidying pass that dedupes memories and proposes threads retroactively, on its own interval and (optionally) its own API profile.
 

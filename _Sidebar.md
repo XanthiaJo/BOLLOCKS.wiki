@@ -12,10 +12,13 @@
 - [Characters](Characters)
 - [Chatting](Chatting)
 - [Connections](Connections)
+- [Tools](Tools)
+- [Catch-up Recaps](Catch-up-Recaps)
 - [World](World)
 - [Memories](Memories)
 - [Story Threads](Story-Threads)
 - [Memory Profiles](Memory-Profiles)
+- [Chat Profiles](Chat-Profiles)
 
 *Help*
 - [FAQ](FAQ)
